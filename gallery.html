@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+     <header class="header-section">
+        <div class="header-container">
+          <div class="header-content">
+            <div class="header-brand">
+              <div class="header-logo">
+                  <img src="images/logo.png" alt="site logo">
+              </div>
+              <h1 class="header-title">Book Haven Bookstore</h1>
+          </div>
+
+      
+            <nav class="header-nav-links">
+              <a href="index.html">Home</a>
+              <a href="about.html">About</a>
+              <a href="gallery.html">Gallery</a>
+              <a href="community.html">Community</a>
+            </nav>
+          </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="gallery-section">
+            <div class="gallery-container">
+
+              <div class="title-and-buttom">
+                <h2 class="section-title">Book Gallery</h2>
+                <button class="view-cart-button" id="view-cart-button">View Cart</button>
+              </div>
+                
+
+                <div class="gallery-content-grid">
+
+                        <article class="book-card">
+                            <img src="images/Client3_Book1.png" alt="Briemine 4ever">
+                            <h3 class="book-title">Briemine 4ever</h3>
+                            <p>A heartfelt story about friendship, resilience, and finding home in unexpected places.</p>
+                            <button class="add-to-cart-button" data-item="Briemine 4ever">Add to Cart</button>
+                        </article>
+
+                        <article class="book-card">
+                            <img src="images/Client3_Book2.png" alt="The Last Voyage">
+                            <h3 class="book-title">Glory Riders</h3>
+                            <p>An action-packed adventure following a group of riders chasing freedom and redemption.</p>
+                            <button class="add-to-cart-button" data-item="Glory Riders">Add to Cart</button>
+                        </article>
+
+                        <article class="book-card">
+                            <img src="images/Client3_Book3.png" alt="Mystery of the Old Manor">
+                            <h3 class="book-title">Sorcerer’s Shadowed Chronicles</h3>
+                            <p>A dark fantasy tale of magic, power, and secrets hidden in the shadows.</p>
+                            <button class="add-to-cart-button" data-item="Sorcerer’s Shadowed Chronicles">Add to Cart</button>
+                        </article>
+
+                        <article class="book-card">
+                            <img src="images/Client3_Magazine1.png" alt="Galactic Odyssey">
+                            <h3 class="book-title">Ball</h3>
+                            <p>A playful and humorous book that celebrates curiosity and imagination.</p> 
+                            <button class="add-to-cart-button" data-item="Ball">Add to Cart</button>
+                        </article>
+
+                        <article class="book-card">
+                            <img src="images/Client3_Magazine2.png" alt="Whispers in the Wind">
+                            <h3 class="book-title">Travel</h3>
+                            <p>A curated guide to the top destinations you shouldn’t miss this year.</p>
+                            <button class="add-to-cart-button" data-item="Travel">Add to Cart</button>
+                        </article>
+
+                        <article class="book-card">
+                            <img src="images/Client3_Magazine3.png" alt="The Enchanted Forest">
+                            <h3 class="book-title">Eat</h3>    
+                            <p>A delicious exploration of breakfast favorites and the timeless cake debate.</p>
+                            <button class="add-to-cart-button" data-item="Eat">Add to Cart</button>
+                        </article>
+
+                        <article class="book-card">
+                            <img src="images/Client3_Notebook.png" alt="Chronicles of Time">
+                            <h3 class="book-title">Book Haven Bookstore</h3>
+                            <p>A mysterious and thought-provoking work that invites readers to define its meaning.</p>   
+                            <button class="add-to-cart-button" data-item="Book Haven Bookstore">Add to Cart</button>
+                        </article>
+
+                        <article class="book-card">
+                            <img src="images/Client3_Stickers.png" alt="Dreamscapes Journal">
+                            <h3 class="book-title">Book Lover Stickers Collection</h3>
+                            <p>A charming set of stickers celebrating reading and bookish joy.</p>
+                            <button class="add-to-cart-button" data-item="Stickers Collection">Add to Cart</button>
+                        </article>
+
+                        <article class="book-card">
+                                <img src="images/Client3_ToteBag.png" alt="Wanderlust Calendar">
+                                <h3 class="book-title">Bookstore Tote Bag</h3>
+                                <p>A durable, stylish tote perfect for carrying books and everyday essentials.</p>
+                                <button class="add-to-cart-button" data-item="Bookstore Tote Bag">Add to Cart</button>
+                        </article>
+
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+
+      <!------------------- MODAL-------------------------->
+
+    <div id="cart-modal" class="modal">
+      
+      <div class="modal-content">
+        <span class="close" id="close-cart-modal">CLOSE</span>
+        <h3>Your Cart</h3>
+        <br>
+        <ul id="cart-items"></ul>
+        <br>
+        <br>
+        <button id="clear-cart-button" class="cart-button">Clear Cart</button>
+        <button id="process-order-button" class="cart-button">Process Order</button>
+      </div>
+    </div>
+
+<!--------------------FOOTER---------------------------->
+
+    <footer class="footer-section">
+      <div class="footer-container">
+        <div class="footer-content">
+
+          <div class="footer-newsletter">
+            <p>Sign up for our Newsletter</p>
+
+            <form class="footer-form" id="newsletterForm">
+                <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+                <button id="subscribed-button" type="submit">Subscribe</button>
+            </form>
+          </div>
+
+            <div class="footer-social-links">
+              <a href="#" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a href="#" aria-label="Twitter">
+                <i class="fa-brands fa-x-twitter"></i>
+              </a>
+              <a href="#" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a href="#" aria-label="YouTube">
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+            </div>
+
+
+        </div>
+
+        <nav class="footer-nav-links">
+          <a href="index.html">Home</a> |
+          <a href="about.html">About</a> |
+          <a href="gallery.html">Gallery</a> |
+          <a href="community.html">Community</a>
+        </nav>
+
+
+      </div>
+  </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
